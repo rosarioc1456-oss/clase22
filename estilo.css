@@ -1,0 +1,464 @@
+body {
+background-image: url('../img/Herro\ Banner-01.png');
+background-size:96em;
+background-position:initial; 
+background-repeat: no-repeat;
+}
+.card1, .card2, .card3, .card4, .card5, .card6, .card7, .card8 {
+    border-radius: 1em;
+    padding: 1em; 
+    box-sizing: border-box; 
+    background-color: #fff;
+    box-shadow: 0 0.5em 1em rgba(0, 0, 0, 0.1); 
+    
+    
+}
+.banner4{
+  margin: 0;
+  padding: 0;
+}
+.pee{
+  margin: 1em;
+}
+.pee img{
+  border-radius: 1em;
+}
+.info-container{
+  padding: 0;
+  margin: 0;
+}
+.navbar-brand{
+  height: 1em;
+  display: block;
+  margin: 0 auto;
+}
+header {
+  padding: 1.7em;
+  margin-bottom: 4.5em;
+}
+
+.navbar-brand {
+  font-size: 1.8em;
+  color: #001F3F;
+}
+
+.nav-link {
+  color: #001F3F;
+  margin-right: 1em;
+}
+
+.nav-link:hover {
+  color: #0a58ca;
+}
+
+.form-control {
+  border-radius: 2em;
+  padding: 0.5em 1em;
+  font-size: 1em;
+  border: 0.06em solid #ced4da;
+  margin-right: 1em;
+}
+
+.btn-custom {
+  background-color: #003459;
+  border-color: transparent;
+  color: white;
+  font-size: 1em;
+  font-weight: 500;
+  border-radius: 3em;
+  padding: 0.5em 1.5em;
+}
+
+.fondo-background-image {
+  background-image: url('../img/Herro\ Banner-01.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 25em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.subtitulo1 {
+  font-family:Poppins;
+  font-size: 3em;
+  color: #003459;
+  font-weight: bolder;
+  text-align: left;
+  margin-bottom: 0.5em;
+}
+.subtitulo2 {
+  font-family: Poppins;
+  font-size: 2.4em;
+  color: #003459;
+  font-weight: semi-bold;
+  text-align: left;
+  margin-bottom: 0.8em;
+}
+.párrafo-principal {
+  font-family: Poppins;
+  font-size: 1em;
+  color:#242B33;
+  font-weight:normal;
+  margin-bottom: 1em;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: transparent;
+  border-color: #003459;
+  color: #003459;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  margin-top: 0.8em;
+  font-size: 1em;
+  text-align: center;
+  margin-right: 1em;
+}
+.btn-secondary {
+  background-color: #003459;
+  border-color: #003459;
+  color: white;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  margin-top: 0.8em;
+  font-size: 1em;
+  text-align: center;
+}
+
+
+.párrafo2 {
+  font-family: Poppins;
+  font-size: 1em;
+  color:#000000;
+  font-weight:normal;
+  justify-content: center;
+  margin-top: 20em;
+}
+
+h3 {
+  font-family: Poppins;
+  font-size: 1.5em;
+  color: #003459;
+  font-weight: semi-bold;
+  text-align: left;
+  margin-top: 0.5em;
+  margin-bottom: auto;
+}
+
+.btn-primary.btn-sm {
+background-color: transparent;
+  border-color: #003459;
+  color: #003459;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  font-size: 1em;
+  text-align: center;
+  justify-content: end;
+  margin-right: 1em;
+  margin-top: 21.5em;
+}
+
+.perrito {
+  width: 17em;
+  height: 16.5em;
+  padding: 0.5em;
+  border-radius: 1em;
+}
+
+.nombre {
+  font-family: Poppins;
+  font-size: 1em;
+  color: #00171F;
+  font-weight: semi-bold;
+  text-align: left;
+  margin-bottom: 0.5em;
+}
+.nombre1 {
+  font-family: Poppins;
+  font-size: 0.9em;
+  color: #00171F;
+  font-weight: semi-bold;
+  text-align: left;
+  margin-bottom: 0.5em;
+}
+.descripción1 {
+  font-family: Poppins;
+  font-size: 0.7em;
+  color:#242B33;
+  font-weight:normal;
+  margin-bottom: 0.5em;
+  margin-top: 0.5em;
+  justify-content: center;
+}
+
+.descripción {
+  font-family: Poppins;
+  font-size: 0.7em;
+  color:#242B33;
+  font-weight:normal;
+  margin-bottom: 0.5em;
+  justify-content: center;
+}
+
+.precio {
+  font-family: Poppins;
+  font-size: 0.9em;
+  color: #00171F;
+  font-weight: bolder;
+  margin-bottom: 1em;
+  justify-content: center;
+}
+
+.card{
+  border-radius: 1em;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+  padding-top: 0.2em;
+  padding-bottom: 0.3em;
+  margin-top: auto;
+}
+
+.banner2{
+background-image: url('../img/banner2.jpg');
+background-size:80em;
+margin-left: 2em;
+margin-right: 2em;
+border-radius: 1.25em;
+}
+.parrafo{
+  font-family: Poppins;
+  font-size: 1em;
+  color:#000000;
+  font-weight:normal;
+  justify-content: end;
+  margin-top: 1em;
+  margin-right: 2em;
+}
+
+h1{
+  font-family: Poppins;
+  font-size: 1.5em;
+  color: #003459;
+  font-weight: bolder;
+  text-align: left;
+  margin-bottom: 0.5em;
+}
+h2 {
+  font-family: Poppins;
+  font-size: 1.5em;
+  color: #003459;
+  font-weight: semi-bold;
+  text-align: left;
+  margin-bottom: 0.8em;
+  }
+
+
+.card-container{
+  border-radius: 1em;
+}
+
+.btn-pet{
+  background-color: #00A7E7;
+  border-color: transparent;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 1.5em;
+  padding: 1em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  font-size: 0.8em;
+  text-align: center;
+}
+
+.nombre3{
+  font-family:Poppins;
+  font-size: 1em;
+  color: #003459;
+  font-weight: bolder;
+  text-align: left;
+  padding-top: 1em;
+}
+.descripción3{
+  font-family:Poppins;
+  font-size: 0.7em;
+  color: #000000;
+  font-weight: normal;
+  text-align: left;
+}
+.parrafo-final1{
+  font-family: Poppins;
+  font-size: 0.9em;
+  color:#242B33;
+  font-weight:normal;
+  text-align: end;
+
+}
+
+.párrafo3 {
+  font-family: Poppins;
+  font-size: 1em;
+  color:#000000;
+  font-weight:normal;
+  justify-content: center;
+  margin-top: 1em;
+}
+
+.perrito2{
+  width: 23em;
+  height: 15em;
+  padding: 0.5em;
+  border-radius: 1em;
+}
+
+.banner4{
+background-image: url('../img/Banner22-01.png');
+background-size:80em;
+background-position:initial; 
+background-repeat: no-repeat;
+border-radius: 1.5em;
+display: flex;
+align-items:flex-start;
+justify-content: center;
+height: 40em;
+width: auto;
+margin-bottom: auto;
+}
+
+
+.h1-banner{
+  font-family: Poppins;
+  font-size: 2.5em;
+  color: #003459;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 0.5em;
+  margin-right: 1em;
+  margin-top: 2em;
+}
+
+.h2-banner{
+  font-family: Poppins;
+  font-size: 1.7em;
+  color: #003459;
+  font-weight: bold;
+  text-align: end;
+  margin-bottom: 0.5em;
+  margin-right: 3em;
+}
+
+.parrafo{
+  font-family: Poppins;
+  font-size: 0.8em;
+  color:#000000;
+  font-weight: normal;
+  justify-content: end;
+  margin-top: 1em;
+  margin-right: 6.2em;
+}
+
+.botonbordeazul{
+  background-color: transparent;
+  border-color: #003459;
+  color: #003459;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  margin-top: 1.5em;
+  font-size: 1em;
+  text-align: center;
+  margin-right: 1em;
+}
+
+.botonazul{
+  background-color: #003459;
+  border-color: #003459;
+  color: white;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  margin-top: 1.5em;
+  font-size: 1em;
+  text-align: center;
+  margin-right: 5em;
+}
+
+.info-container{
+  margin-top: 1em;
+}
+
+.botonazul{
+  background-color: #003459;
+  border-color: #003459;
+  color: white;
+  border-radius: 1.5em;
+  padding: 0.5em 1.5em;
+  margin-top: 1.5em;
+  font-size: 1em;
+  text-align: center;
+  margin-right: 5em;
+}
+
+.final{
+  background-color: #FCEED5;
+  border-radius: 3em 3em 0em 0em;
+}
+
+.azul{
+  background-color: #003459;
+  border-radius: 1.5em;
+  width: 70%;
+  height: 8em;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.img-fluid{
+  height: 4em;
+  margin-right: 2em;
+}
+
+.parrafo-footer{
+  font-family: Poppins;
+  font-size: 1.2em;
+  color:#FFFFFF;
+  font-weight: bold;
+  justify-content: right;
+  margin-left: 1.5em;
+}
+
+.navbar-nav-final{
+  color: #001F3F;
+  margin-right: 1em;
+  list-style-type: none;
+  display: flex;
+gap:2em;
+}
+
+
+.footer-text {
+    font-size: 14px;
+    color: #333;
+}
+
+
+.footer-logo {
+    height: 40px; 
+}
+
+.social-icon img {
+    width: 1.5em;
+    height: 1.5em;
+    margin-right: 1em;
+}
+
+
+
+.footer-policy {
+    font-size: 14px;
+    text-decoration: none;
+    color: #333;
+    margin-right: 20px;
+}
+
+.footer-policy:hover {
+    color: #007bff;
+}
